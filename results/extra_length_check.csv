@@ -1,0 +1,9 @@
+embedding,clauses_with_at_least_this_many_words,clauses,flagged,distance_auc
+word2vec,0,2252,230,0.3977
+word2vec,10,2075,228,0.4285
+word2vec,20,1489,184,0.455
+word2vec,30,861,128,0.4715
+minilm,0,2252,230,0.3334
+minilm,10,2075,228,0.3481
+minilm,20,1489,184,0.3418
+minilm,30,861,128,0.3537

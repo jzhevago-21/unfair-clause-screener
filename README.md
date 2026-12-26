@@ -10,7 +10,14 @@ The prediction, written before any results, is in [PREDICTION.md](PREDICTION.md)
 
 ## Results
 
-<!-- findings -->
+<!-- findings:start -->
+**In short: on this data, you need examples of unfairness to find unfair clauses. They do not stand out as unusual.**
+
+- **The prediction was right.** Closeness to unfair beat distance from typical with both embeddings. With word2vec the AUC was 0.884 against 0.366, and with MiniLM it was 0.808 against 0.380.
+- **Flagged clauses were, if anything, closer to the average clause than unflagged ones.** Both distance scores fall below 0.5. This fits the idea that unfair clauses are written to sound familiar, but it does not prove why they do.
+- **The simple baseline beat every embedding score.** It reached an AUC of 0.974, and 95 of its top 100 clauses were flagged, against 74 for the best embedding score.
+- **The embedding trained on contracts beat the pretrained one** on closeness to unfair.
+<!-- findings:end -->
 
 ### All test clauses
 
@@ -105,6 +112,7 @@ The intervals come from redrawing the test clauses at random 2,000 times. Random
 - **English consumer terms from online platforms only.** The results may not carry over to other contracts, languages or countries.
 - **Single sentences.** A clause may only be unfair, or fair, in the context of the whole contract.
 - **"Unusual" has one narrow meaning here:** far from the average training clause. Very short fragments and headings also count as unusual by that measure. Other definitions could give other answers.
+- **Clause length plays a part in the distance result.** Flagged clauses tend to be longer, and long clauses sit closer to the average. A check on validation, added after the test run, found that among clauses of 30 words or more the word2vec distance score is close to guessing, while the MiniLM one stays clearly below it ([results/extra_length_check.csv](results/extra_length_check.csv)). So "not unusual" is well supported, but "more typical than average" is less certain.
 - **The baseline has an advantage.** It learns from unflagged clauses too, while closeness to unfair only sees flagged ones.
 - **The intervals may be too narrow.** Clauses from the same company resemble each other, but the dataset does not say which contract each came from, so they are treated as independent.
 - **Small categories** give very uncertain results.
@@ -129,6 +137,7 @@ streamlit run app.py
 |---|---|
 | `PREDICTION.md` | The prediction, committed before any results |
 | `src/step1` to `step5` | The five steps, in order |
+| `src/extra_length_check.py` | A check on clause length, added after the test run |
 | `src/check_readme.py` | Checks this page's numbers against `results/` |
 | `results/mistakes.csv` | 40 test mistakes, with a `my_notes` column to fill in |
 | `app.py` | The demo |

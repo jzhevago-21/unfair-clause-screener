@@ -10,6 +10,7 @@ STEPS = [
     ["src/step2_embed.py"],
     ["src/step3_tune.py"],
     ["src/step4_test.py"],
+    ["src/extra_length_check.py"],
     ["src/step5_report.py"],
     ["src/check_readme.py"],
 ]

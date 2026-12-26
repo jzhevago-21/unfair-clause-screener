@@ -58,6 +58,16 @@ def main():
         r = counts.loc[split]
         same(numbers(" ".join(cells)), [r.original, r.removed_also_in_test, r.removed_repeats, r.final,
                                         r.flagged_final, round(100 * r.flagged_share, 1)], split)
+    # Every decimal in the written summary must be a rounded value from the results file.
+    findings = README.split("<!-- findings:start -->")[1].split("<!-- findings:end -->")[0]
+    known = {f"{v:.3f}" for v in overall["auc"]} | {"0.5"}
+    for shown in re.findall(r"\d+\.\d+", findings):
+        assert shown in known, f"summary: {shown} is not in the results file"
+        checked += 1
+    best = json.loads((RESULTS / "choices.json").read_text())["best_embedding_score"]
+    for score in ("tfidf_logistic", best):
+        assert re.search(rf"\b{overall.loc[score, 'flagged_in_top_100']}\b", findings), score
+        checked += 1
     print(f"README check passed: {checked} numbers match the results files.")
 
 
