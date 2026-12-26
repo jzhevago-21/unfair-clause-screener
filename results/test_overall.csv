@@ -1,0 +1,6 @@
+score,auc,auc_low,auc_high,average_precision,flagged_in_top_100,clauses,flagged,flagged_share
+word2vec_distance,0.3661,0.324,0.4077,0.0765,0,1599,168,0.1051
+word2vec_closeness,0.8843,0.8566,0.9096,0.5878,74,1599,168,0.1051
+minilm_distance,0.3802,0.3366,0.4215,0.0785,2,1599,168,0.1051
+minilm_closeness,0.8085,0.7757,0.84,0.4066,46,1599,168,0.1051
+tfidf_logistic,0.9742,0.9637,0.9831,0.878,95,1599,168,0.1051

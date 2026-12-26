@@ -1,0 +1,5 @@
+first,second,auc_difference,difference_low,difference_high
+word2vec_closeness,word2vec_distance,0.5182,0.4606,0.5745
+minilm_closeness,minilm_distance,0.4282,0.3643,0.4944
+minilm_closeness,word2vec_closeness,-0.0758,-0.1127,-0.0395
+tfidf_logistic,word2vec_closeness,0.09,0.0664,0.1169

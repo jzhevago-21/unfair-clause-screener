@@ -1,0 +1,41 @@
+category,clauses,score,auc,auc_low,auc_high,in_top_100,warning
+Limitation of liability,37,word2vec_distance,0.2363,0.1679,0.3128,0,
+Limitation of liability,37,word2vec_closeness,0.9433,0.9055,0.9735,23,
+Limitation of liability,37,minilm_distance,0.3399,0.2612,0.418,0,
+Limitation of liability,37,minilm_closeness,0.787,0.7273,0.8438,4,
+Limitation of liability,37,tfidf_logistic,0.9646,0.9384,0.9854,22,
+Unilateral termination,37,word2vec_distance,0.3483,0.2756,0.4251,0,
+Unilateral termination,37,word2vec_closeness,0.8173,0.7518,0.8772,9,
+Unilateral termination,37,minilm_distance,0.3737,0.2926,0.4486,0,
+Unilateral termination,37,minilm_closeness,0.7618,0.6929,0.8274,10,
+Unilateral termination,37,tfidf_logistic,0.9805,0.962,0.9939,24,
+Unilateral change,36,word2vec_distance,0.4706,0.389,0.5518,0,
+Unilateral change,36,word2vec_closeness,0.7686,0.6968,0.8395,6,
+Unilateral change,36,minilm_distance,0.4386,0.3437,0.5319,2,
+Unilateral change,36,minilm_closeness,0.7503,0.6765,0.8181,8,
+Unilateral change,36,tfidf_logistic,0.963,0.931,0.9883,21,
+Content removal,12,word2vec_distance,0.2444,0.1496,0.3451,0,"fewer than 30 clauses, treat as a rough hint"
+Content removal,12,word2vec_closeness,0.933,0.8838,0.9723,5,"fewer than 30 clauses, treat as a rough hint"
+Content removal,12,minilm_distance,0.2628,0.1307,0.4136,0,"fewer than 30 clauses, treat as a rough hint"
+Content removal,12,minilm_closeness,0.8389,0.7405,0.9268,5,"fewer than 30 clauses, treat as a rough hint"
+Content removal,12,tfidf_logistic,0.9899,0.9799,0.9974,7,"fewer than 30 clauses, treat as a rough hint"
+Contract by using,23,word2vec_distance,0.2358,0.1568,0.3243,0,"fewer than 30 clauses, treat as a rough hint"
+Contract by using,23,word2vec_closeness,0.9295,0.8911,0.9627,10,"fewer than 30 clauses, treat as a rough hint"
+Contract by using,23,minilm_distance,0.1379,0.0794,0.204,0,"fewer than 30 clauses, treat as a rough hint"
+Contract by using,23,minilm_closeness,0.9105,0.8417,0.9643,15,"fewer than 30 clauses, treat as a rough hint"
+Contract by using,23,tfidf_logistic,0.9791,0.9575,0.9954,12,"fewer than 30 clauses, treat as a rough hint"
+Choice of law,13,word2vec_distance,0.578,0.4752,0.6831,0,"fewer than 30 clauses, treat as a rough hint"
+Choice of law,13,word2vec_closeness,0.9708,0.9306,0.993,11,"fewer than 30 clauses, treat as a rough hint"
+Choice of law,13,minilm_distance,0.5161,0.4286,0.6032,0,"fewer than 30 clauses, treat as a rough hint"
+Choice of law,13,minilm_closeness,0.8299,0.7205,0.9301,2,"fewer than 30 clauses, treat as a rough hint"
+Choice of law,13,tfidf_logistic,0.9987,0.9968,0.9999,12,"fewer than 30 clauses, treat as a rough hint"
+Jurisdiction,16,word2vec_distance,0.6086,0.5033,0.6981,0,"fewer than 30 clauses, treat as a rough hint"
+Jurisdiction,16,word2vec_closeness,0.9388,0.8738,0.9853,11,"fewer than 30 clauses, treat as a rough hint"
+Jurisdiction,16,minilm_distance,0.6436,0.5785,0.7056,0,"fewer than 30 clauses, treat as a rough hint"
+Jurisdiction,16,minilm_closeness,0.8243,0.7528,0.8876,2,"fewer than 30 clauses, treat as a rough hint"
+Jurisdiction,16,tfidf_logistic,0.979,0.9663,0.99,4,"fewer than 30 clauses, treat as a rough hint"
+Arbitration,7,word2vec_distance,0.2939,0.1531,0.443,0,"fewer than 30 clauses, treat as a rough hint"
+Arbitration,7,word2vec_closeness,0.9657,0.9252,0.9933,4,"fewer than 30 clauses, treat as a rough hint"
+Arbitration,7,minilm_distance,0.4945,0.3875,0.6347,0,"fewer than 30 clauses, treat as a rough hint"
+Arbitration,7,minilm_closeness,0.9281,0.8904,0.965,3,"fewer than 30 clauses, treat as a rough hint"
+Arbitration,7,tfidf_logistic,0.99,0.9787,0.998,4,"fewer than 30 clauses, treat as a rough hint"

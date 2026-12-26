@@ -15,6 +15,15 @@ The prediction, written before any results, is in [PREDICTION.md](PREDICTION.md)
 ### All test clauses
 
 <!-- overall:start -->
+The test split has 1599 clauses, of which 168 (10.5%) are flagged. Picking 100 at random would find about 11.
+
+| Score | AUC (95% interval) | Average precision | Flagged in top 100 |
+|---|---|---|---|
+| Baseline (TF-IDF + logistic regression) | 0.974 (0.964 to 0.983) | 0.878 | 95 |
+| Closeness to unfair (word2vec) | 0.884 (0.857 to 0.910) | 0.588 | 74 |
+| Closeness to unfair (MiniLM) | 0.808 (0.776 to 0.840) | 0.407 | 46 |
+| Distance from typical (MiniLM) | 0.380 (0.337 to 0.421) | 0.079 | 2 |
+| Distance from typical (word2vec) | 0.366 (0.324 to 0.408) | 0.076 | 0 |
 <!-- overall:end -->
 
 How to read this:
@@ -28,6 +37,12 @@ How to read this:
 Direct comparisons on the same clauses. If an interval does not include zero, the difference is unlikely to be luck:
 
 <!-- comparisons:start -->
+| Comparison | AUC difference (95% interval) |
+|---|---|
+| Closeness to unfair (word2vec) minus Distance from typical (word2vec) | +0.518 (+0.461 to +0.575) |
+| Closeness to unfair (MiniLM) minus Distance from typical (MiniLM) | +0.428 (+0.364 to +0.494) |
+| Closeness to unfair (MiniLM) minus Closeness to unfair (word2vec) | -0.076 (-0.113 to -0.040) |
+| Baseline (TF-IDF + logistic regression) minus Closeness to unfair (word2vec) | +0.090 (+0.066 to +0.117) |
 <!-- comparisons:end -->
 
 ### By type of unfairness
@@ -35,6 +50,16 @@ Direct comparisons on the same clauses. If an interval does not include zero, th
 Each row compares that category's clauses with all unflagged test clauses. The embedding shown is the one that did best on validation. **Rows marked "small number" have fewer than 30 test clauses, so treat them as rough hints.** A clause can belong to more than one category.
 
 <!-- categories:start -->
+| Category | Test clauses | Distance from typical (word2vec) | Closeness to unfair (word2vec) | Baseline (TF-IDF + logistic regression) | Warning |
+|---|---|---|---|---|---|
+| Limitation of liability | 37 | 0.236 (0.168 to 0.313) | 0.943 (0.905 to 0.974) | 0.965 (0.938 to 0.985) |  |
+| Unilateral termination | 37 | 0.348 (0.276 to 0.425) | 0.817 (0.752 to 0.877) | 0.981 (0.962 to 0.994) |  |
+| Unilateral change | 36 | 0.471 (0.389 to 0.552) | 0.769 (0.697 to 0.840) | 0.963 (0.931 to 0.988) |  |
+| Contract by using | 23 | 0.236 (0.157 to 0.324) | 0.929 (0.891 to 0.963) | 0.979 (0.958 to 0.995) | small number |
+| Jurisdiction | 16 | 0.609 (0.503 to 0.698) | 0.939 (0.874 to 0.985) | 0.979 (0.966 to 0.990) | small number |
+| Choice of law | 13 | 0.578 (0.475 to 0.683) | 0.971 (0.931 to 0.993) | 0.999 (0.997 to 1.000) | small number |
+| Content removal | 12 | 0.244 (0.150 to 0.345) | 0.933 (0.884 to 0.972) | 0.990 (0.980 to 0.997) | small number |
+| Arbitration | 7 | 0.294 (0.153 to 0.443) | 0.966 (0.925 to 0.993) | 0.990 (0.979 to 0.998) | small number |
 <!-- categories:end -->
 
 ![AUC by category](results/chart_by_category.png)
@@ -54,6 +79,11 @@ All five scores by category, including how many reached the top 100, are in [res
 Before anything else, clauses in train or validation that also appear in test were removed, and so were repeats within each split. Two clauses count as the same if they match after ignoring case, spaces and punctuation.
 
 <!-- counts:start -->
+| Split | Original | Removed: also in test | Removed: repeats | Final | Flagged |
+|---|---|---|---|---|---|
+| train | 5532 | 42 | 114 | 5376 | 617 (11.5%) |
+| validation | 2275 | 10 | 13 | 2252 | 230 (10.2%) |
+| test | 1607 | 0 | 8 | 1599 | 168 (10.5%) |
 <!-- counts:end -->
 
 ## Method

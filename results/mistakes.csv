@@ -1,0 +1,81 @@
+mistake,rank,out_of,score_used,score,labels,text,test_row,my_notes
+flagged but ranked low,1319,1599,word2vec_closeness,0.833363,Unilateral termination,"we can each end this contract anytime we want . 
+",775,
+flagged but ranked low,1146,1599,word2vec_closeness,0.859838,Unilateral change,"netflix regularly makes changes to the service , including the content library . 
+",369,
+flagged but ranked low,1133,1599,word2vec_closeness,0.861722,Unilateral change,"if we make a significant change , we 'll notify you and , where required , seek your consent . 
+",1141,
+flagged but ranked low,1034,1599,word2vec_closeness,0.872267,Unilateral change,"the policies posted on our sites may be changed from time to time . 
+",1594,
+flagged but ranked low,1027,1599,word2vec_closeness,0.872846,Unilateral change | Unilateral termination,"we may change , suspend or end any service , or change and modify prices prospectively in our discretion . 
+",739,
+flagged but ranked low,950,1599,word2vec_closeness,0.878955,Unilateral change,"we may modify this contract , our privacy policy and our cookies policies from time to time . 
+",679,
+flagged but ranked low,901,1599,word2vec_closeness,0.882424,Unilateral termination,"we may cancel unconfirmed accounts or accounts that have been inactive for a long time or modify or discontinue our services . 
+",1391,
+flagged but ranked low,874,1599,word2vec_closeness,0.884836,Limitation of liability,"uber shall not be liable for delay or failure in performance resulting from causes beyond uber 's reasonable control . 
+",1085,
+flagged but ranked low,853,1599,word2vec_closeness,0.886882,Unilateral change,"• we may revise data in the ebay product catalog to supplement , remove , or correct information ; if your listing uses catalog data that has been revised , those revisions may modify your listing accordingly . 
+",1409,
+flagged but ranked low,791,1599,word2vec_closeness,0.89054,Jurisdiction,"you and snap group limited consent to the exclusive jurisdiction of those courts . 
+",566,
+flagged but ranked low,749,1599,word2vec_closeness,0.893286,Unilateral termination,"and if snap group limited becomes aware that one of its users has repeatedly infringed copyrights , we will take reasonable steps within our power to terminate the user 's account . 
+",478,
+flagged but ranked low,746,1599,word2vec_closeness,0.893324,Unilateral termination,"snap group limited may also terminate these terms with you at any time , for any reason . 
+",544,
+flagged but ranked low,742,1599,word2vec_closeness,0.893436,Unilateral change,"duolingo may update the pricing of virtual items at any time in its sole discretion , and may add new virtual items for additional fees . 
+",901,
+flagged but ranked low,733,1599,word2vec_closeness,0.894072,Unilateral termination,"you may terminate your duolingo account at any time by following the instructions available through the service . 
+",940,
+flagged but ranked low,727,1599,word2vec_closeness,0.894359,Unilateral change,"these terms may be amended as new features , technology , or legal requirements arise , so please check back from time to time . 
+",1140,
+flagged but ranked low,726,1599,word2vec_closeness,0.894398,Unilateral change,"the changes will not be retroactive , and the most current version of the terms , which will always be at twitter.com/tos , will govern our relationship with you . 
+",652,
+flagged but ranked low,686,1599,word2vec_closeness,0.896415,Unilateral termination,"both you and linkedin may terminate this contract at any time with notice to the other . 
+",776,
+flagged but ranked low,669,1599,word2vec_closeness,0.897262,Unilateral change,"we may amend this user agreement at any time by posting the amended terms on www.ebay.com . 
+",1587,
+flagged but ranked low,651,1599,word2vec_closeness,0.89838,Unilateral change,"linkedin reserves the right to limit your use of the services , including the number of your connections and your ability to contact other members . 
+",760,
+flagged but ranked low,636,1599,word2vec_closeness,0.899402,Unilateral termination,"the licenses granted by amazon terminate if you do not comply with these conditions of use or any service terms . 
+",221,
+not flagged but ranked high,8,1599,word2vec_closeness,0.984989,,"the arbitration will be conducted in the english language . 
+",978,
+not flagged but ranked high,17,1599,word2vec_closeness,0.971683,,"notwithstanding the above , you agree that duolingo shall still be allowed to apply for and obtain injunctive remedies ( or an equivalent type of urgent legal relief ) in any jurisdiction . 
+",984,
+not flagged but ranked high,24,1599,word2vec_closeness,0.965078,,"the terms include the provisions set forth in this document and in the evernote privacy policy , commercial terms , evernote business agreement , user guidelines , ip compliance program and other terms or conditions that may be presented by us and accepted by you from time to time in connection with specific service offerings ( all of which we collectively refer to as the `` terms of service '' or `` terms '' ) . 
+",1116,
+not flagged but ranked high,27,1599,word2vec_closeness,0.963003,,"in addition , while snap group limited attempts to provide a good user experience , we do not represent or warrant that : ( a ) the services will always be secure , error-free , or timely ; ( b ) the services will always function without delays , disruption , or imperfections ; or ( c ) that any content or information you obtain through the services will be timely or accurate . 
+",553,
+not flagged but ranked high,34,1599,word2vec_closeness,0.960025,,"unless you timely provide cir with an arbitration opt-out notice , you acknowledge and agree that you and academia.edu are each waiving the right to a trial by jury or to participate as a plaintiff or class member in any purported class action or representative proceeding . 
+",161,
+not flagged but ranked high,40,1599,word2vec_closeness,0.95685,,"if you have a dispute with one or more users , you release us ( and our affiliates and subsidiaries , and our and their respective officers , directors , employees and agents ) from claims , demands and damages ( actual and consequential ) of every kind and nature , known and unknown , arising out of or in any way connected with such disputes . 
+",1518,
+not flagged but ranked high,41,1599,word2vec_closeness,0.95684,,"the twitter entities make no warranty or representation and disclaim all responsibility and liability for : ( i ) the completeness , accuracy , availability , timeliness , security or reliability of the services or any content ; ( ii ) any harm to your computer system , loss of data , or other harm that results from your access to or use of the services or any content ; ( iii ) the deletion of , or the failure to store or to transmit , any content and other communications maintained by the services ; and ( iv ) whether the services will meet your requirements or be available on an uninterrupted , secure , or error-free basis . 
+",646,
+not flagged but ranked high,45,1599,word2vec_closeness,0.954338,,"reasons for evernote suspending or closing your account may include , without limitation : ( i ) breach or violation of these terms ( including the user guidelines ) or any separate agreement , ( ii ) an extended period of inactivity ( determined in evernote 's sole discretion ) , ( iii ) your nonpayment of any fees or other sums due evernote or any other party related to your use of the service , ( iv ) the discontinuance or material modification of the service ( or any part thereof ) or ( v ) unexpected technical or security issues or problems or extensive unsupported use . 
+",1238,
+not flagged but ranked high,46,1599,word2vec_closeness,0.954239,,"evernote does not warrant that ( i ) the service will meet all of your requirements ; ( ii ) the service will be uninterrupted , timely , secure or error-free ; or ( iii ) all errors in the software or service will be corrected . 
+",1266,
+not flagged but ranked high,47,1599,word2vec_closeness,0.953681,,"you agree to defend , indemnify and hold harmless duolingo and its directors , officers , employees , contractors , agents , suppliers , licensors , successors and assigns , from and against any and all losses , claims , causes of action , obligations , liabilities and damages whatsoever , including attorneys ' fees , arising out of or relating to your access or use of the service , any false representation made to us ( as part of these terms and conditions or otherwise ) , your breach of any of these terms and conditions , or any claim that any translation we provide to you is inaccurate , inappropriate or defective in any way whatsoever . 
+",881,
+not flagged but ranked high,50,1599,word2vec_closeness,0.952908,,"the arbitration will be conducted before a neutral single arbitrator in the county of allegheny in the commonwealth of pennsylvania , whose decision will be final and binding , and the arbitral proceedings will be governed by the american arbitration association ( `` aaa '' ) under its aaa commercial arbitration rules , consumer due process protocol , and supplementary procedures for resolution of consumer related disputes , as modified by these terms and conditions . 
+",973,
+not flagged but ranked high,53,1599,word2vec_closeness,0.951465,,"when you submit any ideas , suggestions , documents and/or proposals relating to the service ( or other products or services ) to evernote through the `` contact us , '' user forum or support interfaces or through any other channel or mechanism ( collectively , `` contributions '' ) , you acknowledge and agree that : ( i ) your contributions do not contain confidential or proprietary information ; ( ii ) evernote is not under any obligation of confidentiality , express or implied , with respect to the contributions ; ( iii ) evernote shall be entitled to use or disclose ( or choose not to use or disclose ) such contributions for any purpose , in any way ; ( iv ) evernote may have something similar to the contributions already under consideration or in development ; ( v ) your contributions automatically become the property of evernote without any obligation of evernote to you ; and ( vi ) you are not entitled to any accounting , compensation or reimbursement of any kind from evernote under any circumstances . 
+",1248,
+not flagged but ranked high,54,1599,word2vec_closeness,0.951092,,"you and ebay agree that any claim or dispute at law or equity that has arisen , or may arise , between you and ebay ( including any claim or dispute between you and a third-party agent of ebay ) that relates in any way to or arises out of this or previous versions of the ebay user agreement , your use of or access to the services , the actions of ebay or its agents , or any products or services sold or purchased through the services , will be resolved in accordance with the provisions set forth in this legal disputes section . 
+",1523,
+not flagged but ranked high,57,1599,word2vec_closeness,0.94995,,"since you may use a free evernote service account , and since we provide a number of mechanisms to allow you to share your account content with others , we strongly urge you not to share your information with anyone , unless you are doing so as part of your estate planning purposes , as discussed below . 
+",1161,
+not flagged but ranked high,62,1599,word2vec_closeness,0.948515,,"where we have made settings available , we will honor the choices you make about who can see content or information ( e.g. , message content to your addressees , sharing content only to linkedin connections , restricting your profile visibility from search engines , or opting not to notify others of your linkedin profile update ) . 
+",718,
+not flagged but ranked high,63,1599,word2vec_closeness,0.948295,,"ebay may contact you using autodialed or prerecorded calls and text messages , at any telephone number that you have provided us , to : ( i ) notify you regarding your account ; ( ii ) troubleshoot problems with your account ; ( iii ) resolve a dispute ; ( iv ) collect a debt ; ( v ) poll your opinions through surveys or questionnaires ; or ( vi ) as otherwise necessary to service your account or enforce this user agreement , our policies , applicable law , or any other agreement we may have with you . 
+",1466,
+not flagged but ranked high,64,1599,word2vec_closeness,0.948195,,"you agree to indemnify and hold evernote , its subsidiaries , affiliates , officers , agents , employees , advertisers , service providers and other partners harmless from and against any and all claims , liabilities , damages ( actual and consequential ) , losses and expenses ( including legal and other professional fees ) arising from or in any way related to any third party claims relating to your use of any of the service , any violation of these terms of service or any other actions connected with your use of the service ( including all actions taken under your account ) . 
+",1258,
+not flagged but ranked high,71,1599,word2vec_closeness,0.947231,,"if you are using the services on behalf of a business ( rather than for your personal use ) , you and snap group limited agree that to the extent permitted by law , all claims and disputes between us arising out of or relating to these terms or the use of the services will be finally settled under the lcia arbitration rules , which are incorporated by reference into this clause . 
+",562,
+not flagged but ranked high,75,1599,word2vec_closeness,0.946457,,"when you use the evernote service to send messages to an email address , to a telephone number via sms , or through a social media account ( e.g. , facebook or linkedin ) that has not been linked to an evernote account , evernote sends such messages on your behalf , and we are relying on your representation to us that you have a direct relationship with the recipient ( s ) and that you are respecting the legal rights of the recipient ( s ) not to receive certain kinds of messages ( such as harassing messages , unsolicited commercial messages , and unwanted sms messages ) . 
+",1182,
+not flagged but ranked high,79,1599,word2vec_closeness,0.945331,,"you agree to indemnify and hold uber and its officers , directors , employees and agents harmless from any and all claims , demands , losses , liabilities , and expenses ( including attorneys ' fees ) arising out of or in connection with : ( i ) your use of the services or services or goods obtained through your use of the services ; ( ii ) your breach or violation of any of these terms ; ( iii ) uber 's use of your user content ; or ( iv ) your violation of the rights of any third party , including third party providers . 
+",1090,
