@@ -1,8 +1,6 @@
-# Unfair Clause Screener
+# Are potentially unfair contract clauses also linguistically unusual, or do you need examples of unfairness to find them?
 
-> Research demo, not legal advice.
-
-**Are potentially unfair contract clauses also linguistically unusual, or do you need examples of unfairness to find them?**
+**Unfair Clause Screener.** Research demo, not legal advice.
 
 ## Findings
 
