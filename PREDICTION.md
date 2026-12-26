@@ -8,7 +8,9 @@ The prediction line in the original request was sent with its blanks unfilled:
 
 Asked to complete it, Juliana answered:
 
-> I don't think they are linguistically unusual because in framing formulations the farmers intend to make them be read smoothly, sound similar to what a reader oddly expect/has read before
+> I don't think they are linguistically unusual because in framing formulations the framers intend to make them be read smoothly, sound similar to what a reader oddly expect/has read before
+
+*Spelling corrected at Juliana's request, still before any results: "farmers" was changed to "framers". Nothing else was altered.*
 
 ---
 
