@@ -39,12 +39,6 @@ def main():
         same(numbers(auc) + numbers(precision) + numbers(top),
              [r.auc, r.auc_low, r.auc_high, r.average_precision, r.flagged_in_top_100], name)
 
-    pairs = pd.read_csv(RESULTS / "test_comparisons.csv")
-    rows = table("comparisons")
-    assert len(rows) == len(pairs)
-    for (_, shown), r in zip(rows, pairs.itertuples()):
-        same(numbers(shown), [r.auc_difference, r.difference_low, r.difference_high], r.first)
-
     categories = pd.read_csv(RESULTS / "test_by_category.csv").set_index(["category", "score"])
     embedding = json.loads((RESULTS / "choices.json").read_text())["best_embedding_score"].split("_")[0]
     scores = [f"{embedding}_distance", f"{embedding}_closeness", "tfidf_logistic"]

@@ -105,7 +105,7 @@ def write_mistakes(best):
     out.to_csv(path, index=False)
 
 
-def readme_tables(overall, comparisons, categories, choices, counts):
+def readme_tables(overall, categories, choices, counts):
     blocks = {}
     lines = ["| Split | Original | Removed: also in test | Removed: repeats | Final | Flagged |",
              "|---|---|---|---|---|---|"]
@@ -123,12 +123,6 @@ def readme_tables(overall, comparisons, categories, choices, counts):
         lines.append(f"| {NAMES[r['score']]} | {r['auc']:.3f} ({r['auc_low']:.3f} to {r['auc_high']:.3f}) "
                      f"| {r['average_precision']:.3f} | {r['flagged_in_top_100']} |")
     blocks["overall"] = lines
-
-    lines = ["| Comparison | AUC difference (95% interval) |", "|---|---|"]
-    for r in comparisons.to_dict("records"):
-        lines.append(f"| {NAMES[r['first']]} minus {NAMES[r['second']]} | {r['auc_difference']:+.3f} "
-                     f"({r['difference_low']:+.3f} to {r['difference_high']:+.3f}) |")
-    blocks["comparisons"] = lines
 
     embedding = choices["best_embedding_score"].split("_")[0]
     shown = [f"{embedding}_distance", f"{embedding}_closeness", "tfidf_logistic"]
@@ -158,13 +152,12 @@ def fill_readme(blocks):
 def main():
     choices = json.loads((RESULTS / "choices.json").read_text())
     overall = pd.read_csv(RESULTS / "test_overall.csv")
-    comparisons = pd.read_csv(RESULTS / "test_comparisons.csv")
     categories = pd.read_csv(RESULTS / "test_by_category.csv")
     counts = pd.read_csv(RESULTS / "data_counts.csv")
     chart_overall(overall)
     chart_categories(categories, choices["best_embedding_score"])
     write_mistakes(choices["best_embedding_score"])
-    fill_readme(readme_tables(overall, comparisons, categories, choices, counts))
+    fill_readme(readme_tables(overall, categories, choices, counts))
     print("Charts, mistakes.csv and README tables written.")
 
 
