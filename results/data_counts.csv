@@ -1,0 +1,4 @@
+split,original,removed_also_in_test,removed_repeats,final,flagged_final,flagged_share,repeated_clauses_with_different_labels,no_letters_or_digits
+train,5532,42,114,5376,617,0.1148,2,0
+validation,2275,10,13,2252,230,0.1021,0,0
+test,1607,0,8,1599,168,0.1051,0,0

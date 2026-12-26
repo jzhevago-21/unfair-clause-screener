@@ -1,0 +1,7 @@
+{
+  "validation_clauses_also_in_train": 19,
+  "ledgar_train_clauses": 60000,
+  "ledgar_clauses_also_in_test": 0,
+  "dataset_revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c",
+  "minilm_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+}

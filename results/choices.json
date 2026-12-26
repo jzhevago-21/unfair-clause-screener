@@ -1,0 +1,13 @@
+{
+  "k": {
+    "word2vec": 1,
+    "minilm": 10
+  },
+  "baseline": {
+    "ngrams": 2,
+    "min_df": 1,
+    "C": 10,
+    "class_weight": null
+  },
+  "best_embedding_score": "word2vec_closeness"
+}
