@@ -49,7 +49,13 @@ Each type is compared with all unflagged test clauses. Rows marked "small number
 
 ## My conclusions
 
+Unfair clauses in these contracts do not give themselves away by sounding strange. That fits what I expected: framers choose language that reads smoothly and feels familiar. Wording does help to find them, but only once a tool has learned from clauses that experts have already labelled.
 
+For legal tech, I take three things from this:
+
+- **Unusual language is not a warning sign to rely on.** A tool that only looks for odd wording would miss most unfair clauses, and a clause that sounds normal is not necessarily fair.
+- **A flag is a reason to read, not a verdict.** Even the best method here had 5 false alarms in its top 100, and the best embedding score had 26. An unflagged clause has not been cleared either.
+- **Diligent checking stays with people.** These tools can help decide what to read first, but someone still has to read the clause in the context of the whole contract.
 
 ## Method
 
