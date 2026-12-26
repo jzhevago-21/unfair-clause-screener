@@ -49,13 +49,13 @@ Each type is compared with all unflagged test clauses. Rows marked "small number
 
 ## My conclusions
 
-Unfair clauses in these contracts do not give themselves away by sounding strange. That fits what I expected: framers choose language that reads smoothly and feels familiar. Wording does help to find them, but only once a tool has learned from clauses that experts have already labelled.
+In this dataset, potentially unfair clauses did not give themselves away by sounding strange. That fits my expectation that framers choose language that reads smoothly and feels familiar, although these results cannot show intent. Wording did help to find such clauses, but only once a method had learned from examples labelled by experts.
 
-For legal tech, I take three things from this:
+This is one small study of consumer terms, so I see the implications for legal tech as cautious ones:
 
-- **Unusual language is not a warning sign to rely on.** A tool that only looks for odd wording would miss most unfair clauses, and a clause that sounds normal is not necessarily fair.
-- **A flag is a reason to read, not a verdict.** Even the best method here had 5 false alarms in its top 100, and the best embedding score had 26. An unflagged clause has not been cleared either.
-- **Diligent checking stays with people.** These tools can help decide what to read first, but someone still has to read the clause in the context of the whole contract.
+- **Unusual language is not a warning sign to rely on.** Looking only for odd wording would have missed most of the flagged clauses here. A clause that sounds normal is not necessarily fair.
+- **A flag is a reason to read, not a verdict.** Even the best method had 5 false alarms in its top 100, and the best embedding score had 26. A clause that is not flagged has not been cleared either.
+- **Diligent checking stays with people.** Tools like this may help decide what to read first, but judging fairness still needs someone to read the clause in the context of the whole contract and the applicable law.
 
 ## Method
 
