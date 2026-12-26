@@ -95,7 +95,7 @@ python run_all.py                # downloads the data and repeats every step
 streamlit run app.py             # opens the demo
 ```
 
-All tables are in [results/](results), including [40 test mistakes](results/mistakes.csv) to review.
+All tables are in [results/](results), including [40 test mistakes](results/mistakes.csv) with my notes on why each may have gone wrong.
 
 ## Sources
 
