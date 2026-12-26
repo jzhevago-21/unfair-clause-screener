@@ -14,4 +14,4 @@ Asked to complete it, Juliana answered:
 
 ---
 
-*Interpretation, added by Claude and not Juliana's words:* the answer does not name a winner outright. It is read here as "closeness to unfair will beat distance from typical", because it rejects the idea that unfair clauses are linguistically unusual.
+*Interpretation, worded by Claude and confirmed by Juliana ("yes") before any results:* the predicted winner is **closeness to unfair**, because the answer rejects the idea that unfair clauses are linguistically unusual.
