@@ -54,6 +54,7 @@ In this dataset, potentially unfair clauses did not give themselves away by soun
 This is one small study of consumer terms, so I see the implications for legal tech as cautious ones:
 
 - **Unusual language is not a warning sign to rely on.** Looking only for odd wording would have missed most of the flagged clauses here. A clause that sounds normal is not necessarily fair.
+- **One-sided terms can sound fair or shared.** When I read through 40 of the mistakes made by the best embedding score, some of the missed clauses used mutual wording, such as "we can each end this contract", "both you and linkedin may terminate" and "terminate these terms with you". This is my own reading of a few examples, not something I tested.
 - **A flag is a reason to read, not a verdict.** Even the best method had 5 false alarms in its top 100, and the best embedding score had 26. A clause that is not flagged has not been cleared either.
 - **Diligent checking stays with people.** Tools like this may help decide what to read first, but judging fairness still needs someone to read the clause in the context of the whole contract and the applicable law.
 
